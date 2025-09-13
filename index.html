@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Family Intake (Test)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/app.js" defer></script>
+</head>
+
+<body>
+    <main id="app" class="container">
+
+        <!-- Main form card -->
+        <div class="card">
+            <div id="progress" class="progress">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+
+            <h1 id="label" class="label"></h1>
+            <div id="inputSlot"></div>
+
+            <div class="nav">
+                <button id="backBtn" class="btn-secondary" disabled>Previous</button>
+                <button id="nextBtn" class="btn-primary">Next</button>
+                <button id="syncBtn" class="btn-secondary">Sync</button>
+                <button id="newCaseBtn" class="btn-secondary">New Case</button>
+            </div>
+
+            <div id="saveHint" class="save-hint"></div>
+            <div id="riskBox" class="risk hidden"></div>
+            <div id="summaryBox" class="summary hidden"></div>
+            <div id="formsBox" class="panel hidden"></div>
+            <div id="checklistBox" class="panel hidden"></div>
+        </div>
+
+        <!-- Document upload card (new) -->
+        <section class="card" id="uploadCard">
+            <h3>Document Upload (Test)</h3>
+
+            <div class="row" style="gap:12px; align-items:center;">
+                <label for="docType" style="min-width:120px;">Document Type</label>
+                <select id="docType" class="input" style="max-width:280px;">
+                    <option value="">Select…</option>
+                    <option value="passport">Passport</option>
+                    <option value="marriage_certificate">Marriage Certificate</option>
+                    <option value="birth_certificate">Birth Certificate</option>
+                    <option value="i94">I-94</option>
+                    <option value="visa_stamp">Visa/Entry Stamp</option>
+                    <option value="tax_transcript">Tax Transcript</option>
+                    <option value="pay_stubs">Pay Stubs</option>
+                    <option value="photos">Photos</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="row" style="gap:12px; align-items:center; margin-top:8px;">
+                <input id="fileInput" type="file" class="input" />
+                <button id="uploadBtn" class="btn-primary" type="button">Upload</button>
+            </div>
+
+            <div id="uploadHint" class="text-sm" style="margin-top:6px; color:#555;"></div>
+
+            <h4 style="margin-top:16px;">Your Files</h4>
+            <ul id="fileList" class="file-list" style="margin-top:8px;"></ul>
+        </section>
+
+    </main>
+</body>
+
+</html>
